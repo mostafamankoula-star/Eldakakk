@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="المستشار أحمد">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1f2a44">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADdElEQVR4nO3dQXITSRBAUUNwi1mw5xyznCux4kpzpbkHC0U4HGV/M0B3V1Xz3tLYklL8Slm2EB8+f/n7Cd7ycfYNYF3iIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImD9Gn2DZjv329/1R/98/W/K2/JamwOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iB9mPX/yr7zKgpem/LKEpuDJA6SOEjiIImDJA7StKeyrw1Pbi978rbCP02YNfv7bA7SKnE8H53nQ/Pn/JRs2dlXiYMFLRHHcHRWO0CnWnn2JeJgTfPjeP2I+7TYATrP4rPPj4NlTY7jzaMzfGT6ATrJ+rPbHKSZcbxzdIaP3295bDG7zUGaFscPj87wp3daHrvMbnOQ5sTxP4/O8Dn3WB4bzW5zkCbE8VNHZ/jM3ZfHXrPbHKSr4/iFozN8/r7LY7vZL43jl++d4at27GPH2T2skK6L4zePzvC1ey2PTWe3OUgXxXHI0RkuYZflse/sNgfpijgOPDrD5ay/PLae3eYgnR7H4UdnuLSVl8fus9scpHPjOOnoDJe55vK4wew2B+nEOE49OsMlr7Y87jG7zUE6K44Ljs5w+essj9vMbnOQTonjsqMzXMsKy+NOs9scpOPjuPjoDNc1d3ncbPaF3k1wlhXeTXBNHlZI4iB9OvbiVni+8DTp4eB+s9scJHGQxEE6OI4VnvvNug33m93mIB0fx9wD5NoPZHOQTonDo/49rveszXH9fbRCGQ+3mf3Eh5Upv5lcxD1mP/d7jotf8LKUG8x++jekl72OckG7z37wL97e9Jjh8N9LrZzFs61nvyKOhwPvpi2yeGnT2a+L4+E376btsnhpu9mvjuPh5Zw/vLO2DuK1jWafE8dLN/u7/ymLz+7H5yRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdpjzeMW+RNc461+Ct9nmwO3iEOkjhI4iCJgyQOkjhI4iCJgyQO0h4/PmcKm4MkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDtJ3h0xYRlmbf44AAAAASUVORK5CYII=">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADdElEQVR4nO3dQXITSRBAUUNwi1mw5xyznCux4kpzpbkHC0U4HGV/M0B3V1Xz3tLYklL8Slm2EB8+f/n7Cd7ycfYNYF3iIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIImD9Gn2DZjv329/1R/98/W/K2/JamwOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iB9mPX/yr7zKgpem/LKEpuDJA6SOEjiIImDJA7StKeyrw1Pbi978rbCP02YNfv7bA7SKnE8H53nQ/Pn/JRs2dlXiYMFLRHHcHRWO0CnWnn2JeJgTfPjeP2I+7TYATrP4rPPj4NlTY7jzaMzfGT6ATrJ+rPbHKSZcbxzdIaP3295bDG7zUGaFscPj87wp3daHrvMbnOQ5sTxP4/O8Dn3WB4bzW5zkCbE8VNHZ/jM3ZfHXrPbHKSr4/iFozN8/r7LY7vZL43jl++d4at27GPH2T2skK6L4zePzvC1ey2PTWe3OUgXxXHI0RkuYZflse/sNgfpijgOPDrD5ay/PLae3eYgnR7H4UdnuLSVl8fus9scpHPjOOnoDJe55vK4wew2B+nEOE49OsMlr7Y87jG7zUE6K44Ljs5w+essj9vMbnOQTonjsqMzXMsKy+NOs9scpOPjuPjoDNc1d3ncbPaF3k1wlhXeTXBNHlZI4iB9OvbiVni+8DTp4eB+s9scJHGQxEE6OI4VnvvNug33m93mIB0fx9wD5NoPZHOQTonDo/49rveszXH9fbRCGQ+3mf3Eh5Upv5lcxD1mP/d7jotf8LKUG8x++jekl72OckG7z37wL97e9Jjh8N9LrZzFs61nvyKOhwPvpi2yeGnT2a+L4+E376btsnhpu9mvjuPh5Zw/vLO2DuK1jWafE8dLN/u7/ymLz+7H5yRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdpjzeMW+RNc461+Ct9nmwO3iEOkjhI4iCJgyQOkjhI4iCJgyQO0h4/PmcKm4MkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDtJ3h0xYRlmbf44AAAAASUVORK5CYII=">
+<title>المستشار أحمد صلاح الدقاق – إدارة القضايا</title>
+<meta name="claude:search" content="برنامج لإدارة مكتب محاماة باسم المستشار أحمد صلاح الدقاق. يسجل القضايا وبيانات الموكلين ومواعيد الجلسات والأتعاب المدفوعة والمتبقية. واجهة عربية بتصميم داكن وفاتح، شبيه بتطبيقات إدارة القضايا.">
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1c2230;--mut:#6b7280;--gold:#b08a3e;--navy:#1f2a44;--line:#e4e0d6;--red:#b42318;--green:#16794c;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151c;--card:#1b2029;--ink:#eceae4;--mut:#9aa0ab;--gold:#d3ad5f;--navy:#2a3756;--line:#2b313d;--red:#f97066;--green:#4ade80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151c;--card:#1b2029;--ink:#eceae4;--mut:#9aa0ab;--gold:#d3ad5f;--navy:#2a3756;--line:#2b313d;--red:#f97066;--green:#4ade80;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.6}
+header{background:var(--navy);color:#fff;padding:18px 16px;border-bottom:3px solid var(--gold)}
+header h1{margin:0;font-size:20px}header p{margin:2px 0 0;font-size:13px;opacity:.8}
+main{max-width:760px;margin:0 auto;padding:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.stat b{display:block;font-size:20px;color:var(--gold)}.stat span{font-size:12px;color:var(--mut)}
+nav{display:flex;gap:6px;margin-bottom:12px}
+nav button{flex:1;padding:10px 4px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:inherit;font-size:14px;cursor:pointer}
+nav button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+input,select,textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:15px}
+.bar{display:flex;gap:8px;margin-bottom:12px}
+.btn{padding:10px 14px;border:0;border-radius:10px;background:var(--gold);color:#fff;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
+.btn.s{background:var(--card);color:var(--ink);border:1px solid var(--line);font-weight:400;padding:6px 10px;font-size:13px}
+.btn.d{color:var(--red)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+.card h3{margin:0 0 4px;font-size:16px}.row{font-size:13px;color:var(--mut)}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;border:1px solid var(--gold);color:var(--gold);margin-inline-start:6px}
+.acts{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap;align-items:center}
+.red{color:var(--red)}.green{color:var(--green)}
+.empty{text-align:center;color:var(--mut);padding:30px 0}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.ov.show{display:flex}
+.sheet{background:var(--bg);width:100%;max-width:560px;max-height:92%;overflow:auto;border-radius:16px 16px 0 0;padding:16px}
+.sheet label{display:block;font-size:13px;color:var(--mut);margin:8px 0 3px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pay{display:flex;gap:6px;width:100%}.pay input{padding:6px 8px}
+</style>
+</head>
+<body>
+<header><h1>⚖️ المستشار أحمد صلاح الدقاق</h1><p>نظام إدارة القضايا والجلسات والأتعاب</p></header>
+<main>
+<div class="stats" id="stats"></div>
+<nav id="tabs"><button data-t="cases" class="on">القضايا</button><button data-t="sess">الجلسات</button><button data-t="fees">الأتعاب</button><button data-t="bk">نسخة احتياطية</button></nav>
+<div id="view"></div>
+</main>
+
+<div class="ov" id="ov"><div class="sheet">
+<h2 id="ft" style="margin:0 0 4px;font-size:18px">قضية جديدة</h2>
+<label>اسم الموكل</label><input id="f_client">
+<div class="g2"><div><label>رقم الهاتف</label><input id="f_phone" type="tel"></div><div><label>رقم القضية</label><input id="f_no"></div></div>
+<div class="g2"><div><label>المحكمة</label><input id="f_court"></div><div><label>نوع القضية</label><input id="f_type" placeholder="مدني، جنائي، أسرة…"></div></div>
+<div class="g2"><div><label>الحالة</label><select id="f_st"><option>متداولة</option><option>محجوزة للحكم</option><option>مؤجلة</option><option>منتهية</option></select></div><div><label>الجلسة القادمة</label><input id="f_date" type="date"></div></div>
+<div class="g2"><div><label>الأتعاب المتفق عليها</label><input id="f_fee" type="number" min="0"></div><div><label>المدفوع</label><input id="f_paid" type="number" min="0"></div></div>
+<label>ملاحظات</label><textarea id="f_notes" rows="3"></textarea>
+<div class="acts" style="margin-top:14px"><button class="btn" id="save">حفظ</button><button class="btn s" id="cancel">إلغاء</button></div>
+</div></div>
+
+<script>
+var KEY="daqqaq_cases", cases=[], tab="cases", editId=null, q="", delId=null, rsArm=false;
+try{cases=JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){cases=[]}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(cases))}catch(e){}}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function $(i){return document.getElementById(i)}
+function money(n){return (Number(n)||0).toLocaleString("ar-EG")+" ج.م"}
+function today(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function fdate(s){if(!s)return"—";var d=new Date(s+"T00:00:00");return d.toLocaleDateString("ar-EG",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}
+function days(s){return Math.round((new Date(s+"T00:00:00")-new Date(today()+"T00:00:00"))/864e5)}
+function stats(){
+  var up=cases.filter(function(c){return c.date&&c.date>=today()&&c.st!=="منتهية"}).length;
+  var rem=cases.reduce(function(a,c){return a+Math.max(0,(+c.fee||0)-(+c.paid||0))},0);
+  $("stats").innerHTML='<div class="stat"><b>'+cases.length.toLocaleString("ar-EG")+'</b><span>إجمالي القضايا</span></div><div class="stat"><b>'+up.toLocaleString("ar-EG")+'</b><span>جلسات قادمة</span></div><div class="stat"><b style="font-size:15px">'+money(rem)+'</b><span>أتعاب متبقية</span></div>';
+}
+function render(){
+  stats();
+  Array.prototype.forEach.call(document.querySelectorAll("#tabs button"),function(b){b.className=b.dataset.t===tab?"on":""});
+  var h="";
+  if(tab==="cases"){
+    h+='<div class="bar"><input id="srch" placeholder="بحث بالاسم أو رقم القضية…" value="'+esc(q)+'"><button class="btn" id="add">+ قضية</button></div>';
+    var l=cases.filter(function(c){var t=(c.client+" "+c.no+" "+c.court+" "+c.type).toLowerCase();return t.indexOf(q.toLowerCase())>-1});
+    if(!l.length)h+='<div class="empty">'+(cases.length?"لا توجد نتائج":"لا توجد قضايا بعد. اضغط «+ قضية» للبدء.")+'</div>';
+    l.forEach(function(c){h+=card(c)});
+  }else if(tab==="sess"){
+    var s=cases.filter(function(c){return c.date&&c.st!=="منتهية"}).sort(function(a,b){return a.date<b.date?-1:1});
+    if(!s.length)h+='<div class="empty">لا توجد جلسات مسجلة</div>';
+    s.forEach(function(c){var d=days(c.date);var lbl=d<0?'<span class="red">فاتت منذ '+(-d)+' يوم</span>':d===0?'<span class="red">اليوم</span>':'بعد '+d+' يوم';
+      h+='<div class="card"><h3>'+esc(c.client)+'<span class="tag">'+lbl+'</span></h3><div class="row">'+fdate(c.date)+'</div><div class="row">'+esc(c.court)+' · قضية رقم '+esc(c.no)+'</div></div>'});
+  }else if(tab==="bk"){
+    h+='<div class="card"><h3>نسخة احتياطية</h3><div class="row">1) اضغط «إنشاء نسخة» ثم انسخ النص وابعته لنفسك على واتساب.<br>2) لو البيانات اتمسحت، الصق النص هنا واضغط «استرجاع».</div></div><textarea id="bkbox" rows="7" placeholder="النص يظهر هنا، أو الصق نسخة قديمة"></textarea><div class="acts"><button class="btn" id="mk">إنشاء نسخة</button><button class="btn s" id="rs">استرجاع</button><span id="bkmsg" class="row"></span></div>';
+  }else{
+    var tf=0,tp=0;
+    cases.forEach(function(c){tf+=+c.fee||0;tp+=+c.paid||0});
+    h+='<div class="card"><div class="row">إجمالي الأتعاب: <b>'+money(tf)+'</b></div><div class="row">المحصّل: <b class="green">'+money(tp)+'</b></div><div class="row">المتبقي: <b class="red">'+money(Math.max(0,tf-tp))+'</b></div></div>';
+    if(!cases.length)h+='<div class="empty">لا توجد بيانات</div>';
+    cases.forEach(function(c){var r=(+c.fee||0)-(+c.paid||0);
+      h+='<div class="card"><h3>'+esc(c.client)+'</h3><div class="row">الأتعاب '+money(c.fee)+' · المدفوع '+money(c.paid)+'</div><div class="row">المتبقي: <b class="'+(r>0?"red":"green")+'">'+money(Math.max(0,r))+'</b></div><div class="acts"><div class="pay"><input type="number" min="0" placeholder="دفعة جديدة" id="p'+c.id+'"><button class="btn s" data-pay="'+c.id+'">تسجيل</button></div></div></div>'});
+  }
+  $("view").innerHTML=h;
+}
+function card(c){
+  var del=delId===c.id?'<span class="red">حذف نهائي؟</span><button class="btn s d" data-yes="'+c.id+'">نعم</button><button class="btn s" data-no="1">لا</button>':'<button class="btn s" data-edit="'+c.id+'">تعديل</button><button class="btn s d" data-del="'+c.id+'">حذف</button>';
+  return '<div class="card"><h3>'+esc(c.client)+'<span class="tag">'+esc(c.st)+'</span></h3><div class="row">قضية رقم '+esc(c.no||"—")+' · '+esc(c.type||"—")+'</div><div class="row">'+esc(c.court||"—")+(c.phone?' · <a href="tel:'+esc(c.phone)+'" style="color:var(--gold)">'+esc(c.phone)+'</a>':'')+'</div><div class="row">الجلسة القادمة: '+fdate(c.date)+'</div>'+(c.notes?'<div class="row">📝 '+esc(c.notes)+'</div>':'')+'<div class="acts">'+del+'</div></div>';
+}
+function openForm(id){
+  editId=id;var c=cases.filter(function(x){return x.id===id})[0]||{st:"متداولة"};
+  $("ft").textContent=id?"تعديل القضية":"قضية جديدة";
+  $("f_client").value=c.client||"";$("f_phone").value=c.phone||"";$("f_no").value=c.no||"";$("f_court").value=c.court||"";$("f_type").value=c.type||"";$("f_st").value=c.st;$("f_date").value=c.date||"";$("f_fee").value=c.fee||"";$("f_paid").value=c.paid||"";$("f_notes").value=c.notes||"";
+  $("ov").className="ov show";
+}
+$("cancel").onclick=function(){$("ov").className="ov"};
+$("save").onclick=function(){
+  var n=$("f_client").value.trim();if(!n){$("f_client").focus();return}
+  var o={client:n,phone:$("f_phone").value.trim(),no:$("f_no").value.trim(),court:$("f_court").value.trim(),type:$("f_type").value.trim(),st:$("f_st").value,date:$("f_date").value,fee:+$("f_fee").value||0,paid:+$("f_paid").value||0,notes:$("f_notes").value.trim()};
+  if(editId){cases=cases.map(function(c){return c.id===editId?Object.assign({},c,o):c})}else{o.id=Date.now();cases.unshift(o)}
+  persist();$("ov").className="ov";render();
+};
+document.addEventListener("click",function(e){
+  var t=e.target,d=t.dataset||{};
+  if(d.t){tab=d.t;render()}
+  else if(t.id==="add")openForm(null);
+  else if(d.edit)openForm(+d.edit);
+  else if(d.del){delId=+d.del;render()}
+  else if(d.no){delId=null;render()}
+  else if(d.yes){cases=cases.filter(function(c){return c.id!==+d.yes});delId=null;persist();render()}
+  else if(t.id==="mk"){var b=$("bkbox");b.value=JSON.stringify(cases);b.focus();b.select();var ok=false;try{ok=document.execCommand("copy")}catch(x){}$("bkmsg").textContent=ok?"تم النسخ ✔":"اضغط مطولاً على النص وانسخه"}
+  else if(t.id==="rs"){try{var a=JSON.parse($("bkbox").value);if(!Array.isArray(a))throw 0;if(!rsArm){rsArm=true;$("bkmsg").textContent="هيستبدل البيانات الحالية. اضغط استرجاع تاني للتأكيد";return}cases=a;persist();rsArm=false;tab="cases";render()}catch(x){$("bkmsg").textContent="النص غير صالح"}}
+  else if(d.pay){var v=+$("p"+d.pay).value;if(v>0){cases=cases.map(function(c){if(c.id===+d.pay)c.paid=(+c.paid||0)+v;return c});persist();render()}}
+});
+document.addEventListener("input",function(e){if(e.target.id==="srch"){q=e.target.value;var p=e.target.selectionStart;render();var s=$("srch");s.focus();s.setSelectionRange(p,p)}});
+render();
+</script>
+</body>
+</html>
